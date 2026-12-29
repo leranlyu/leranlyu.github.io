@@ -3,81 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leran Lyu — Physics-Informed ML for Semiconductor Simulation</title>
+<title>Leran Lyu</title>
 <meta name="description" content="Leran Lyu — ETH Zurich computational science engineer working on physics-informed neural networks, differentiable simulation and TCAD for semiconductor devices.">
 <style>
-:root{--bg:#fbfbf9;--fg:#1a1d21;--muted:#5b6470;--accent:#1756c2;--card:#fff;--border:#e3e6ea}
-@media(prefers-color-scheme:dark){:root{--bg:#101318;--fg:#e8ebef;--muted:#9aa4b2;--accent:#6ea8ff;--card:#171c23;--border:#262e3a}}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65}
-main{max-width:760px;margin:0 auto;padding:56px 24px 72px}
-h1{font-size:2.1rem;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 8px;font-size:1.05rem}
-.links a{color:var(--accent);text-decoration:none;margin-right:16px}.links a:hover{text-decoration:underline}
-h2{font-size:1.25rem;margin:40px 0 12px;border-bottom:1px solid var(--border);padding-bottom:6px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:14px 0}
-.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted)}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
-.stat{border:1px solid var(--border);border-radius:10px;padding:8px 14px;text-align:center}
-.stat b{display:block;font-size:1.1rem}.stat span{color:var(--muted);font-size:.8rem}
-ul{padding-left:20px}footer{margin-top:56px;color:var(--muted);font-size:.9rem}
+:root{--bg:#fff;--fg:#111;--muted:#555;--accent:#1756c2}
+@media(prefers-color-scheme:dark){:root{--bg:#111418;--fg:#e8ebef;--muted:#9aa4b2;--accent:#6ea8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.7}
+main{max-width:680px;margin:0 auto;padding:64px 24px 80px}
+h1{font-size:2rem;margin:0 0 24px;font-weight:600}
+h2{font-size:1.15rem;margin:40px 0 10px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.links{margin:-12px 0 28px;font-size:.95rem}.links a{margin-right:18px}
+ul{padding-left:22px}li{margin:10px 0}
+.muted{color:var(--muted)}footer{margin-top:56px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
 <main>
 <h1>Leran Lyu</h1>
-<p class="sub">Physics-informed machine learning for semiconductor device simulation</p>
-<p class="links">
-<a href="https://github.com/leranlyu">GitHub</a>
-<a href="https://www.linkedin.com/in/llr015">LinkedIn</a>
-<a href="https://leranlyu.github.io/ebm-pinn-lab/">Live demo</a>
-</p>
+<p class="links"><a href="https://github.com/leranlyu">GitHub</a><a href="https://www.linkedin.com/in/llr015">LinkedIn</a><a href="https://leranlyu.github.io/ebm-pinn-lab/">Live demo</a></p>
 
-<h2>About</h2>
-<p>I am a computational science engineer (M.Sc., ETH Zurich) and research assistant at ETH's Institute of Electromagnetic Fields. My work sits where numerical simulation meets machine learning: physics-informed neural networks (PINNs), differentiable solvers and surrogate models for semiconductor device physics — drift-diffusion, hydrodynamic and energy-balance models, TCAD workflows (Silvaco ATLAS, COMSOL), and inverse problems such as doping-profile reconstruction.</p>
-<p>Before ETH I earned dual B.Sc. degrees in Materials Science &amp; Engineering and in Mathematics &amp; Computer Science at Guangdong Technion (Technion – Israel Institute of Technology).</p>
+<p>Hi! I'm a computational science engineer at ETH Zurich, where I completed my M.Sc. in Computational Science and Engineering (thesis grade 6.0/6.0) and work as a research assistant at the <a href="https://ife.ee.ethz.ch/">Institute of Electromagnetic Fields</a>. Before ETH, I earned dual B.Sc. degrees in Materials Science &amp; Engineering and in Mathematics &amp; Computer Science at Guangdong Technion – Israel Institute of Technology.</p>
 
-<h2>Featured project</h2>
-<div class="card">
-<h3><a href="https://leranlyu.github.io/ebm-pinn-lab/" style="color:var(--accent);text-decoration:none">EBM PINN Lab — 5D PINN Surrogate</a></h3>
-<p>An interactive browser demo of a physics-informed surrogate for an n⁺–n⁻–n⁺ silicon device under the energy-balance model. Five sliders drive eight field profiles, benchmarked against ATLAS reference cases, with forward and inverse modes.</p>
-<div class="stats">
-<div class="stat"><b>0.46%</b><span>worst field error, forward</span></div>
-<div class="stat"><b>0.48%</b><span>mean error, 12 held-out cases</span></div>
-<div class="stat"><b>~390×</b><span>faster per case than ATLAS</span></div>
-</div>
-</div>
-
-<h2>Projects</h2>
-<div class="card">
-<h3><a href="https://github.com/leranlyu/pinn4hdm_present" style="color:var(--accent);text-decoration:none">PINN4HDM / PINN4EBM</a></h3>
-<p>Physics-informed neural networks for semiconductor hydrodynamic and energy-balance models of an n⁺–n⁻–n⁺ device, validated against ATLAS with error and speed-up analysis.</p>
-</div>
-<div class="card">
-<h3><a href="https://github.com/leranlyu/ddm_2d_for_gaas_present" style="color:var(--accent);text-decoration:none">2D GaAs Drift-Diffusion FEM Solver</a></h3>
-<p>A finite-element drift-diffusion solver for a 2D GaAs MESFET (MATLAB): Schottky boundary conditions, nonlinear Poisson equation, Newton iteration and continuity equations, with validation plots.</p>
-</div>
-
-<h2>Other projects</h2>
-<div class="card">
-<h3><a href="https://github.com/leranlyu/huayuan" style="color:var(--accent);text-decoration:none">Huayuan — Bottled-Water Mini Program</a></h3>
-<p>A WeChat mini program for a bottled-water delivery business, built end to end with cloud development (JavaScript).</p>
-</div>
-<div class="card">
-<h3><a href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2" style="color:var(--accent);text-decoration:none">Game Boy Assembly Demo (team project, 2023)</a></h3>
-<p>Software-engineering course project at GTIIT: Game Boy assembly demo games (C / assembly), built in a six-person team.</p>
-</div>
-
-<h2>Research interests</h2>
+<p>My research lies in:</p>
 <ul>
-<li>Physics-informed neural networks and neural operators for PDEs</li>
-<li>Differentiable simulation and surrogate modelling for TCAD</li>
-<li>Inverse problems: parameter and doping-profile identification</li>
-<li>Scientific ML for electronic design automation (EDA)</li>
+<li><strong>Physics-informed neural networks for semiconductor devices</strong> — building PINN solvers and surrogates for drift-diffusion, hydrodynamic and energy-balance transport models, benchmarked against TCAD reference solutions.</li>
+<li><strong>Differentiable simulation and inverse problems</strong> — using automatic differentiation through device models to reconstruct doping profiles and calibrate physical parameters from measured or simulated characteristics.</li>
+<li><strong>Fast surrogate modelling for TCAD workflows</strong> — replacing minutes-long ATLAS runs with millisecond inference while keeping field-level accuracy below half a percent.</li>
 </ul>
 
-<h2>Contact</h2>
-<p>Find me on <a href="https://www.linkedin.com/in/llr015" style="color:var(--accent)">LinkedIn</a> or <a href="https://github.com/leranlyu" style="color:var(--accent)">GitHub</a>.</p>
+<p>For my master's thesis I built a five-dimensional PINN surrogate for an n<sup>+</sup>–n<sup>−</sup>–n<sup>+</sup> silicon device under the energy-balance model. Across twelve held-out ATLAS cases it reproduces all eight field profiles with 0.48% mean error at roughly 390× lower cost per case, and supports inverse reconstruction of device parameters. You can try it in the browser: <a href="https://leranlyu.github.io/ebm-pinn-lab/"><strong>EBM PINN Lab</strong></a>.</p>
 
-<footer>Leran Lyu · ETH Zurich</footer>
+<h2>Projects</h2>
+<ul>
+<li><a href="https://github.com/leranlyu/ebm-pinn-lab"><strong>EBM PINN Lab</strong></a> — interactive demo of the 5D PINN surrogate above, with forward and inverse modes.</li>
+<li><a href="https://github.com/leranlyu/pinn4hdm_present"><strong>PINN4HDM / PINN4EBM</strong></a> — physics-informed solvers for hydrodynamic and energy-balance device models.</li>
+<li><a href="https://github.com/leranlyu/ddm_2d_for_gaas_present"><strong>2D GaAs Drift-Diffusion FEM Solver</strong></a> — finite-element drift-diffusion simulation for GaAs devices.</li>
+</ul>
+
+<h2>Other projects</h2>
+<ul>
+<li><a href="https://github.com/leranlyu/huayuan"><strong>Huayuan</strong></a> — WeChat mini program for a bottled-water delivery business (JavaScript, cloud development).</li>
+<li><a href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2"><strong>Game Boy Demo</strong></a> — Game Boy assembly coursework project.</li>
+</ul>
+
+<p>I care about simulation tools that are both physically faithful and fast enough to use in design loops. I'm currently looking for industry roles in scientific ML, TCAD/EDA and semiconductor simulation — if that sounds like your team, <strong>let's talk</strong>.</p>
+
+<footer>Leran Lyu · Zurich, Switzerland</footer>
 </main>
 </body>
 </html>
