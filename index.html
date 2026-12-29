@@ -9,17 +9,21 @@
 :root{--bg:#fff;--fg:#111;--muted:#555;--accent:#1756c2}
 @media(prefers-color-scheme:dark){:root{--bg:#111418;--fg:#e8ebef;--muted:#9aa4b2;--accent:#6ea8ff}}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.7}
-main{max-width:680px;margin:0 auto;padding:64px 24px 80px}
+main{max-width:860px;margin:0 auto;padding:64px 24px 80px}
 h1{font-size:2rem;margin:0 0 24px;font-weight:600}
 h2{font-size:1.15rem;margin:40px 0 10px}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .links{margin:-12px 0 28px;font-size:.95rem}.links a{margin-right:18px}
 ul{padding-left:22px}li{margin:10px 0}
 .muted{color:var(--muted)}footer{margin-top:56px;color:var(--muted);font-size:.9rem}
+.lang{float:right;font-size:.9rem;cursor:pointer;background:none;border:1px solid var(--muted);color:var(--fg);border-radius:6px;padding:2px 10px;font-family:inherit}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
+<button class="lang" id="langBtn">中文</button>
+<div id="en">
 <h1>Leran Lyu</h1>
 <p class="links"><a href="https://github.com/leranlyu">GitHub</a><a href="https://www.linkedin.com/in/llr015">LinkedIn</a><a href="https://leranlyu.github.io/ebm-pinn-lab/">Live demo</a></p>
 
@@ -50,6 +54,39 @@ ul{padding-left:22px}li{margin:10px 0}
 <p>I care about simulation tools that are both physically faithful and fast enough to use in design loops. I'm currently looking for industry roles in scientific ML, TCAD/EDA and semiconductor simulation — if that sounds like your team, <strong>let's talk</strong>.</p>
 
 <footer>Leran Lyu · Zurich, Switzerland</footer>
+</div>
+<div id="zh" hidden>
+<h1>吕乐然</h1>
+<p class="links"><a href="https://github.com/leranlyu">GitHub</a><a href="https://www.linkedin.com/in/llr015">领英</a><a href="https://leranlyu.github.io/ebm-pinn-lab/">在线演示</a></p>
+<p>你好！我是苏黎世联邦理工学院（ETH Zurich）的计算科学工程师，在该校完成计算科学与工程硕士学位（论文成绩 6.0/6.0），目前在<a href="https://ife.ee.ethz.ch/">电磁场研究所</a>担任研究助理。来 ETH 之前，我在广东以色列理工学院获得材料科学与工程、数学与计算机科学双学士学位。</p>
+<p>我的研究方向包括：</p>
+<ul>
+<li><strong>面向半导体器件的物理信息神经网络</strong>——为漂移-扩散、流体动力学和能量平衡输运模型构建 PINN 求解器与代理模型，并与 TCAD 参考解对标验证。</li>
+<li><strong>可微仿真与逆问题</strong>——通过器件模型的自动微分反演掺杂分布、校准物理参数。</li>
+<li><strong>面向 TCAD 流程的快速代理建模</strong>——将数分钟的 ATLAS 仿真压缩到毫秒级推理，同时保持场分布误差低于 0.5%。</li>
+</ul>
+<p>硕士论文中，我为能量平衡模型下的 n<sup>+</sup>–n<sup>−</sup>–n<sup>+</sup> 硅器件构建了五维 PINN 代理模型。在 12 个留出的 ATLAS 工况上，八个场分布的平均误差为 0.48%，单工况成本降低约 390 倍，并支持器件参数逆反演。欢迎在浏览器中体验：<a href="https://leranlyu.github.io/ebm-pinn-lab/"><strong>EBM PINN Lab</strong></a>。</p>
+<h2>项目</h2>
+<ul>
+<li><a href="https://github.com/leranlyu/ebm-pinn-lab"><strong>EBM PINN Lab</strong></a>——上述 5D PINN 代理的交互式演示，含正向与逆向模式。</li>
+<li><a href="https://github.com/leranlyu/pinn4hdm_present"><strong>PINN4HDM / PINN4EBM</strong></a>——流体动力学与能量平衡器件模型的物理信息求解器。</li>
+<li><a href="https://github.com/leranlyu/ddm_2d_for_gaas_present"><strong>2D GaAs 漂移-扩散有限元求解器</strong></a>。</li>
+</ul>
+<h2>其他项目</h2>
+<ul>
+<li><a href="https://github.com/leranlyu/huayuan"><strong>华源水业小程序</strong></a>——桶装水配送微信小程序（JavaScript，云开发）。</li>
+<li><a href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2"><strong>Game Boy 演示</strong></a>——Game Boy 汇编课程项目。</li>
+</ul>
+<p>我关注既忠实于物理、又快到能进入设计循环的仿真工具。目前正在寻找科学机器学习、TCAD/EDA 与半导体仿真方向的工业界岗位——如果这正是你的团队，<strong>欢迎联系</strong>。</p>
+<footer>吕乐然 · 瑞士苏黎世</footer>
+</div>
+<script>
+var btn=document.getElementById('langBtn'),en=document.getElementById('en'),zh=document.getElementById('zh');
+function setLang(l){var isZh=l==='zh';en.hidden=isZh;zh.hidden=!isZh;btn.textContent=isZh?'EN':'中文';document.documentElement.lang=isZh?'zh-CN':'en';try{localStorage.setItem('lang',l)}catch(e){}}
+btn.onclick=function(){setLang(zh.hidden?'zh':'en')};
+var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+if(saved==='zh'||(!saved&&navigator.language&&navigator.language.indexOf('zh')===0))setLang('zh');
+</script>
 </main>
 </body>
 </html>
