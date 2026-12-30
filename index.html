@@ -3,117 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leran Lyu</title>
-<meta name="description" content="Leran Lyu — ETH Zurich computational science engineer working on physics-informed neural networks, differentiable simulation and TCAD for semiconductor devices.">
-<style>
-:root{--bg:#fff;--fg:#111;--muted:#555;--accent:#1756c2;--border:#e3e6ea}
-@media(prefers-color-scheme:dark){:root{--bg:#111418;--fg:#e8ebef;--muted:#9aa4b2;--accent:#6ea8ff;--border:#262e3a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.7}
-.wrap{max-width:1080px;margin:0 auto;padding:48px 24px 80px;display:grid;grid-template-columns:250px 1fr;gap:56px}
-aside{position:sticky;top:48px;align-self:start}
-.avatar{width:200px;height:auto;border-radius:16px;display:block}
-aside h1{font-size:1.6rem;margin:20px 0 6px}
-.bio{color:var(--muted);font-size:.95rem;margin:0 0 18px}
-aside ul{list-style:none;padding:0;margin:0;font-size:.95rem}
-aside li{margin:8px 0}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-main h2{font-size:1.15rem;margin:40px 0 10px}
-main ul{padding-left:22px}main li{margin:10px 0}
-.lang{position:fixed;top:20px;right:24px;font-size:.9rem;cursor:pointer;background:var(--bg);border:1px solid var(--muted);color:var(--fg);border-radius:6px;padding:2px 10px;font-family:inherit;z-index:10}
-[hidden]{display:none!important}
-@media(max-width:760px){.wrap{grid-template-columns:1fr;gap:28px}aside{position:static;text-align:left}.avatar{width:160px}}
-</style>
+<title>Leran Lyu · Scientific Machine Learning &amp; Semiconductor Simulation | TCAD</title>
+<meta name="description" content="Leran Lyu, research assistant at ETH Zurich. Explore semiconductor device solvers, physics-informed neural networks and interactive TCAD surrogates.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<button class="lang" id="langBtn">中文</button>
-<div class="wrap">
-<aside>
-<img class="avatar" src="avatar.jpg" alt="Leran Lyu">
-<div id="side-en">
-<h1>Leran Lyu</h1>
-<p class="bio">M.Sc. Computational Science and Engineering, ETH Zurich. Research assistant, Institute of Electromagnetic Fields.</p>
-<ul>
-<li>📍 Zurich, Switzerland</li>
-<li>🏛 ETH Zurich</li>
-<li><a href="mailto:llr015@outlook.com">✉ Email</a></li>
-<li><a href="https://github.com/leranlyu">GitHub</a></li>
-<li><a href="https://www.linkedin.com/in/llr015">LinkedIn</a></li>
-<li><a href="https://leranlyu.github.io/ebm-pinn-lab/">EBM PINN Lab demo</a></li>
-<li><a href="Leran_Lyu_CV_EN.pdf">CV (English, PDF)</a></li>
-<li><a href="Leran_Lyu_CV_ZH.pdf">简历（中文，PDF）</a></li>
-</ul>
-</div>
-<div id="side-zh" hidden>
-<h1>吕乐然</h1>
-<p class="bio">苏黎世联邦理工学院计算科学与工程硕士，电磁场研究所研究助理。</p>
-<ul>
-<li>📍 瑞士苏黎世</li>
-<li>🏛 ETH Zurich</li>
-<li><a href="mailto:llr015@outlook.com">✉ 邮箱</a></li>
-<li><a href="https://github.com/leranlyu">GitHub</a></li>
-<li><a href="https://www.linkedin.com/in/llr015">领英</a></li>
-<li><a href="https://leranlyu.github.io/ebm-pinn-lab/">EBM PINN Lab 演示</a></li>
-<li><a href="Leran_Lyu_CV_ZH.pdf">简历（中文，PDF）</a></li>
-<li><a href="Leran_Lyu_CV_EN.pdf">CV (English, PDF)</a></li>
-</ul>
-</div>
-</aside>
+<body id="top">
+<header><nav><a class="brand" href="#top"><svg width="33" height="25" viewBox="0 0 33 25" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 21C14 21 10 3 19 3S24 21 32 21"/><path opacity=".55" d="M1 16C8 16 11 5 16 5S22 16 32 16"/></svg>Leran Lyu</a>
+<a class=""  href="#research"><span lang="en">Research</span><span lang="zh-CN">研究</span></a><a class=""  href="#projects"><span lang="en">Projects</span><span lang="zh-CN">项目</span></a><a class=""  href="#about"><span lang="en">Experience</span><span lang="zh-CN">经历</span></a><a class="contactnav"  href="#contact"><span lang="en">Contact</span><span lang="zh-CN">联系</span></a>
+<button id="langBtn"><span lang="en">中文</span><span lang="zh-CN">EN</span></button></nav></header>
 <main>
-<div id="en"><p>Hi! I'm a computational science engineer at ETH Zurich, where I completed my M.Sc. in Computational Science and Engineering, advised by <a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/dozent.view?dozide=10019212&semkez=2024S&ansicht=2&lang=en">Prof. Jasmin Smajic</a>, and work as a research assistant at the <a href="https://ife.ee.ethz.ch/">Institute of Electromagnetic Fields</a>. Before ETH, I earned dual B.Sc. degrees in Materials Science &amp; Engineering and in Mathematics &amp; Computer Science at Guangdong Technion – Israel Institute of Technology, advised by <a href="https://www.gtiit.edu.cn/en/viewStaff.aspx?staffNo=45">Prof. Nan Wang</a>.</p>
-<p>My research lies in:</p>
-<ul>
-<li><strong>Physics-informed neural networks for semiconductor devices</strong> — building PINN solvers and surrogates for drift-diffusion, hydrodynamic and energy-balance transport models, benchmarked against TCAD reference solutions.</li>
-<li><strong>Differentiable simulation and inverse problems</strong> — using automatic differentiation through device models to reconstruct doping profiles and calibrate physical parameters from measured or simulated characteristics.</li>
-<li><strong>Fast surrogate modelling for TCAD workflows</strong> — replacing minutes-long ATLAS runs with millisecond inference while keeping field-level accuracy below half a percent.</li>
-</ul>
-<p>For my master's thesis I built a five-dimensional PINN surrogate for an n<sup>+</sup>–n<sup>−</sup>–n<sup>+</sup> silicon device under the energy-balance model. Across twelve held-out ATLAS cases it reproduces all eight field profiles with 0.48% mean error at roughly 390× lower cost per case, and supports inverse reconstruction of device parameters. You can try it in the browser: <a href="https://leranlyu.github.io/ebm-pinn-lab/"><strong>EBM PINN Lab</strong></a>.</p>
-<p>Master's thesis: <em>PINNs for Higher-Order Semiconductor Transport and Inverse Problems</em>. Bachelor's thesis: <em>Phase-Field Crystal Simulation of Grain Boundary Pinning by N<sub>2</sub> Pores</em>.</p>
-<h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/leranlyu/ebm-pinn-lab"><strong>EBM PINN Lab</strong></a> — interactive demo of the 5D PINN surrogate above, with forward and inverse modes.</li>
-<li><a href="https://github.com/leranlyu/pinn4hdm_present"><strong>PINN4HDM / PINN4EBM</strong></a> — physics-informed solvers for hydrodynamic and energy-balance device models.</li>
-<li><a href="https://github.com/leranlyu/ddm_2d_for_gaas_present"><strong>2D GaAs Drift-Diffusion FEM Solver</strong></a> — finite-element drift-diffusion simulation for GaAs devices.</li>
-</ul>
-<h2>Other projects</h2>
-<ul>
-<li><a href="https://github.com/leranlyu/huayuan"><strong>Huayuan</strong></a> — WeChat mini program for a bottled-water delivery business (JavaScript, cloud development).</li>
-<li><a href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2"><strong>Game Boy Demo</strong></a> — Game Boy assembly coursework project.</li>
-</ul>
-<p>I care about simulation tools that are both physically faithful and fast enough to use in design loops. I'm currently looking for industry roles in scientific ML, TCAD/EDA and semiconductor simulation — if that sounds like your team, <strong>let's talk</strong>.</p></div>
-<div id="zh" hidden><p>你好！我是苏黎世联邦理工学院（ETH Zurich）的计算科学工程师，在该校完成计算科学与工程硕士学位，师从 <a href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/dozent.view?dozide=10019212&semkez=2024S&ansicht=2&lang=en">Jasmin Smajic 教授</a>，目前在<a href="https://ife.ee.ethz.ch/">电磁场研究所</a>担任研究助理。来 ETH 之前，我在广东以色列理工学院获得材料科学与工程、数学与计算机科学双学士学位，本科师从 <a href="https://www.gtiit.edu.cn/en/viewStaff.aspx?staffNo=45">王楠教授</a>。</p>
-<p>我的研究方向包括：</p>
-<ul>
-<li><strong>面向半导体器件的物理信息神经网络</strong>——为漂移-扩散、流体动力学和能量平衡输运模型构建 PINN 求解器与代理模型，并与 TCAD 参考解对标验证。</li>
-<li><strong>可微仿真与逆问题</strong>——通过器件模型的自动微分反演掺杂分布、校准物理参数。</li>
-<li><strong>面向 TCAD 流程的快速代理建模</strong>——将数分钟的 ATLAS 仿真压缩到毫秒级推理，同时保持场分布误差低于 0.5%。</li>
-</ul>
-<p>硕士论文中，我为能量平衡模型下的 n<sup>+</sup>–n<sup>−</sup>–n<sup>+</sup> 硅器件构建了五维 PINN 代理模型。在 12 个留出的 ATLAS 工况上，八个场分布的平均误差为 0.48%，单工况成本降低约 390 倍，并支持器件参数逆反演。欢迎在浏览器中体验：<a href="https://leranlyu.github.io/ebm-pinn-lab/"><strong>EBM PINN Lab</strong></a>。</p>
-<p>硕士毕业论文：《基于 PINN 的半导体高阶输运建模与反问题研究》；学士学位论文：《N<sub>2</sub> 气孔对晶界迁移钉扎效应的模拟研究》。</p>
-<h2>项目</h2>
-<ul>
-<li><a href="https://github.com/leranlyu/ebm-pinn-lab"><strong>EBM PINN Lab</strong></a>——上述 5D PINN 代理的交互式演示，含正向与逆向模式。</li>
-<li><a href="https://github.com/leranlyu/pinn4hdm_present"><strong>PINN4HDM / PINN4EBM</strong></a>——流体动力学与能量平衡器件模型的物理信息求解器。</li>
-<li><a href="https://github.com/leranlyu/ddm_2d_for_gaas_present"><strong>2D GaAs 漂移-扩散有限元求解器</strong></a>。</li>
-</ul>
-<h2>其他项目</h2>
-<ul>
-<li><a href="https://github.com/leranlyu/huayuan"><strong>华源水业小程序</strong></a>——桶装水配送微信小程序（JavaScript，云开发）。</li>
-<li><a href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2"><strong>Game Boy 演示</strong></a>——Game Boy 汇编课程项目。</li>
-</ul>
-<p>我关注既忠实于物理、又快到能进入设计循环的仿真工具。目前正在寻找科学机器学习、TCAD/EDA 与半导体仿真方向的工业界岗位——如果这正是你的团队，<strong>欢迎联系</strong>。</p></div>
+<section class="intro">
+<img class="portrait" src="avatar.jpg" alt="Leran Lyu · 吕乐然">
+<div><h1><span lang="en">Leran Lyu <i>吕乐然</i></span><span lang="zh-CN">吕乐然 <i>Leran Lyu</i></span></h1>
+<strong><span lang="en">Computational Scientist · Scientific Machine Learning &amp; Semiconductor Simulation</span><span lang="zh-CN">计算科学研究者 · 科学机器学习与半导体仿真</span></strong>
+<p><span lang="en">I build semiconductor simulation tools, from finite-element solvers to neural surrogates that run in a browser.</span><span lang="zh-CN">我开发半导体器件仿真工具，从有限元求解器到能在浏览器中运行的神经网络代理模型。</span></p>
+<p class="muted"><span lang="en">Research Assistant at ETH Zurich’s Institute of Electromagnetic Fields. I’ve completed all credits for the M.Sc. in Computational Science and Engineering at ETH Zurich.</span><span lang="zh-CN">现任苏黎世联邦理工学院（ETH Zurich）电磁场研究所研究助理，已修完该校计算科学与工程硕士全部学分。</span></p>
+<div class="actions"><a class="primary"  href="https://leranlyu.github.io/ebm-pinn-lab/"><span lang="en">Live demo ↗</span><span lang="zh-CN">在线演示 ↗</span></a><span lang="en"><a class="" download href="Leran_Lyu_CV_EN.pdf">Download CV ↓</a></span><span lang="zh-CN"><a class="" download href="Leran_Lyu_CV_ZH.pdf">下载简历 ↓</a></span><a class=""  href="https://github.com/leranlyu">GitHub</a><a class=""  href="https://www.linkedin.com/in/llr015">LinkedIn</a><a class=""  href="mailto:llr015@outlook.com"><span lang="en">Email</span><span lang="zh-CN">邮件</span></a></div>
+<div class="status"><span lang="en">Open to industry roles in scientific ML, TCAD/EDA and semiconductor simulation.</span><span lang="zh-CN">正在寻找科学机器学习、TCAD/EDA 和半导体仿真方向的工业界岗位。</span></div></div>
+</section>
+<section id="research">
+<div class="feature"><div><small><span lang="en">Featured research</span><span lang="zh-CN">重点研究</span></small>
+<h2>EBM PINN Lab</h2>
+<p><span lang="en">Vary doping or bias to predict eight fields in an n⁺–n⁻–n⁺ silicon device. Run the inverse model to recover parameters from an electric-field profile.</span><span lang="zh-CN">掺杂浓度或偏压改变时，硅器件内部会发生什么？调整输入，预测 n⁺–n⁻–n⁺ 器件的八个物理场，也可以从电场分布反推器件参数。</span></p>
+<div class="actions"><a class="primary"  href="https://leranlyu.github.io/ebm-pinn-lab/"><span lang="en">Launch simulation ↗</span><span lang="zh-CN">运行仿真 ↗</span></a><a class=""  href="https://github.com/leranlyu/ebm-pinn-lab"><span lang="en">Source code ↗</span><span lang="zh-CN">源代码 ↗</span></a></div>
+<div class="stats"><div><b>≈390×</b><span lang="en">Speedup vs. ATLAS</span><span lang="zh-CN">相对 ATLAS 加速比</span></div><div><b>0.48%</b><span lang="en">Mean relative L² error</span><span lang="zh-CN">平均相对 L² 误差</span></div><div><b>12</b><span lang="en">Held-out ATLAS cases</span><span lang="zh-CN">ATLAS 留出工况</span></div></div></div>
+<figure><a href="surrogate.png" target="_blank" rel="noopener"><img src="surrogate.png" alt="5D surrogate vs. ATLAS · W = 220 nm · Six of eight fields" data-alt="五维代理模型与 ATLAS 对比 · W = 220 nm · 展示八个场中的六个"></a><figcaption><span lang="en">5D surrogate vs. ATLAS · W = 220 nm · Six of eight fields</span><span lang="zh-CN">五维代理模型与 ATLAS 对比 · W = 220 nm · 展示八个场中的六个</span> ↗</figcaption></figure></div>
+<details><summary><span lang="en">How I measured speed and accuracy</span><span lang="zh-CN">耗时与误差如何计算</span></summary>
+<p><span lang="en">The 5D model trained with 10 reference profiles averaged 0.48% relative L² error, weighting eight fields and 12 held-out cases equally. The physics-only version averaged 0.70%. The separate 0.46% figure for the fixed 80 nm device is the largest error across its eight fields.</span><span lang="zh-CN">五维模型训练时使用了 10 组参考剖面。在 12 个留出工况、每个工况 8 个场上等权计算，相对 L² 误差均值为 0.48%。仅使用物理约束时为 0.70%。另一个指标 0.46% 指的是固定宽度 80 nm 器件正向求解时八个场中的最大误差。</span></p>
+<p><span lang="en">Per case, ATLAS took 145 s and surrogate inference took 0.37 s for 1,000 points on a shared cloud CPU using Node.js 24. This comparison excludes model training. Browser timing varies by device.</span><span lang="zh-CN">单工况 ATLAS 耗时 145 秒。代理模型在共享云 CPU 上使用 Node.js 24 推理 1,000 个点，耗时 0.37 秒。加速比不含训练时间，浏览器实测速度随设备而异。</span></p></details>
+</section>
+<section id="projects"><h2><span lang="en">Selected projects</span><span lang="zh-CN">精选项目</span></h2>
+<div class="project"><figure><a href="ebm.png" target="_blank" rel="noopener"><img src="ebm.png" alt="Steady-state EBM · PINN vs. Silvaco ATLAS at 0.5 V" data-alt="稳态能量平衡模型 · 0.5 V 下 PINN 与 Silvaco ATLAS 对比"></a><figcaption><span lang="en">Steady-state EBM · PINN vs. Silvaco ATLAS at 0.5 V</span><span lang="zh-CN">稳态能量平衡模型 · 0.5 V 下 PINN 与 Silvaco ATLAS 对比</span> ↗</figcaption></figure>
+<div><small>PyTorch · PINNs</small><h3>PINN4HDM / PINN4EBM</h3>
+<p><span lang="en">I built a modular framework for 1D and 2D hydrodynamic and energy-balance transport, including steady-state and transient experiments.</span><span lang="zh-CN">我为一维和二维流体动力学模型、能量平衡模型开发了模块化求解框架，开展稳态与瞬态实验。</span></p>
+<p><span lang="en">The best reconstruction of a 0.5 V bias had 0.038% relative error. Given potential, electron density and temperature, mobility errors were 0.13% for simplified HDM and 0.25% for EBM.</span><span lang="zh-CN">反演 0.5 V 偏压时，最佳相对误差为 0.038%。给定电势、电子浓度和温度时，简化 HDM 和 EBM 的迁移率反演误差分别为 0.13% 和 0.25%。</span></p>
+<a class=""  href="https://github.com/leranlyu/pinn4hdm_present"><span lang="en">Methods, code &amp; results ↗</span><span lang="zh-CN">方法、代码与结果 ↗</span></a></div></div>
+<div class="project"><figure><a href="gaas.png" target="_blank" rel="noopener"><img src="gaas.png" alt="Schottky contact · Current–voltage comparison" data-alt="肖特基接触 · 电流–电压曲线对比"></a><figcaption><span lang="en">Schottky contact · Current–voltage comparison</span><span lang="zh-CN">肖特基接触 · 电流–电压曲线对比</span> ↗</figcaption></figure>
+<div><small>MATLAB · FEM · COMSOL</small><h3><span lang="en">2D GaAs drift–diffusion solver</span><span lang="zh-CN">二维 GaAs 漂移–扩散求解器</span></h3>
+<p><span lang="en">I assembled the finite-element equations for Poisson and electron–hole continuity from scratch. The solver uses backward Euler time stepping and relaxed Gummel iteration.</span><span lang="zh-CN">我从头组装了泊松方程和电子、空穴连续性方程的有限元系统，采用后向欧拉时间离散与松弛 Gummel 迭代。</span></p>
+<p><span lang="en">I compared simulated fields and currents with COMSOL. The curves diverge most visibly near the onset of conduction.</span><span lang="zh-CN">我用 COMSOL 对照验证场分布和电流。图中两条曲线在开始导通附近的差异最明显。</span></p>
+<a class=""  href="https://github.com/leranlyu/ddm_2d_for_gaas_present"><span lang="en">Solver &amp; validation ↗</span><span lang="zh-CN">求解器与验证结果 ↗</span></a></div></div>
+</section>
+<section id="about"><h2><span lang="en">Experience &amp; education</span><span lang="zh-CN">研究经历与教育背景</span></h2>
+<article><small><span lang="en">Jul 2026 – Present</span><span lang="zh-CN">2026.07 至今</span></small><div><h3><span lang="en">Research Assistant · ETH Zurich</span><span lang="zh-CN">研究助理 · 苏黎世联邦理工学院</span></h3><p><span lang="en">At the <a href="https://ife.ee.ethz.ch/">Institute of Electromagnetic Fields</a>, I combine sparse ATLAS profiles with physical constraints, study which parameters an electric-field measurement can identify and validate reconstructed doping profiles in ATLAS.</span><span lang="zh-CN">在<a href="https://ife.ee.ethz.ch/">电磁场研究所</a>，我将稀疏 ATLAS 数据与物理约束结合，研究如何从电场分布辨识器件参数，并用 ATLAS 验证反演得到的掺杂分布。</span></p></div></article>
+<article><small><span lang="en">Sep 2023 start</span><span lang="zh-CN">2023.09 起</span></small><div><h3><span lang="en">M.Sc. studies · ETH Zurich</span><span lang="zh-CN">硕士阶段 · 苏黎世联邦理工学院</span></h3><p><span lang="en">Computational Science and Engineering, specializing in electromagnetics. Thesis grade 6.0/6.0. Advised by <a class=""  href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/dozent.view?dozide=10019212&semkez=2024S&ansicht=2&lang=en">Prof. Jasmin Smajic</a>.</span><span lang="zh-CN">计算科学与工程，电磁学方向。硕士论文成绩 6.0/6.0，导师为 <a class=""  href="https://www.vvz.ethz.ch/Vorlesungsverzeichnis/dozent.view?dozide=10019212&semkez=2024S&ansicht=2&lang=en">Jasmin Smajic 教授</a>。</span></p></div></article>
+<article><small>2018 – 2023</small><div><h3><span lang="en">Dual B.Sc. · Guangdong Technion – Israel Institute of Technology</span><span lang="zh-CN">双学士 · 广东以色列理工学院</span></h3><p><span lang="en">Materials Science and Engineering, and Mathematics with Computer Science. Graduated with honors. Advised by <a class=""  href="https://www.gtiit.edu.cn/en/viewStaff.aspx?staffNo=45">Prof. Nan Wang</a>.</span><span lang="zh-CN">材料科学与工程、数学与计算机科学，荣誉毕业。导师为<a class=""  href="https://www.gtiit.edu.cn/en/viewStaff.aspx?staffNo=45">王楠教授</a>。</span></p></div></article>
+</section>
+<section><h2><span lang="en">Technical expertise</span><span lang="zh-CN">技术专长</span></h2>
+<dl><dt><span lang="en">Scientific ML</span><span lang="zh-CN">科学机器学习</span></dt><dd><span lang="en">PyTorch, physics-informed neural networks, automatic differentiation, inverse problems</span><span lang="zh-CN">PyTorch、物理信息神经网络、自动微分、反问题</span></dd><dt><span lang="en">Numerical methods</span><span lang="zh-CN">数值方法</span></dt><dd><span lang="en">Finite elements, PDE solvers, Gummel iteration, implicit time integration</span><span lang="zh-CN">有限元、偏微分方程求解、Gummel 迭代、隐式时间积分</span></dd><dt><span lang="en">Semiconductors</span><span lang="zh-CN">半导体仿真</span></dt><dd><span lang="en">Silvaco ATLAS, COMSOL, drift–diffusion, hydrodynamic and energy-balance models</span><span lang="zh-CN">Silvaco ATLAS、COMSOL、漂移–扩散、流体动力学与能量平衡模型</span></dd><dt><span lang="en">Programming</span><span lang="zh-CN">编程</span></dt><dd><span lang="en">Python, MATLAB, JavaScript, Game Boy assembly</span><span lang="zh-CN">Python、MATLAB、JavaScript、Game Boy 汇编</span></dd></dl></section>
+<section><h2><span lang="en">Research &amp; writing</span><span lang="zh-CN">研究与写作</span></h2>
+<p><span lang="en">Master’s thesis</span><span lang="zh-CN">硕士论文</span> · <em><span lang="en">PINNs for Higher-Order Semiconductor Transport and Inverse Problems</span><span lang="zh-CN">基于 PINN 的半导体高阶输运建模与反问题研究</span></em> <a class=""  href="https://github.com/leranlyu/pinn4hdm_present"><span lang="en">Figures &amp; code ↗</span><span lang="zh-CN">图表与代码 ↗</span></a></p>
+<p><span lang="en">Bachelor’s thesis</span><span lang="zh-CN">本科论文</span> · <em><span lang="en">Phase-Field Crystal Simulation of Grain Boundary Pinning by N₂ Pores</span><span lang="zh-CN">N₂ 气孔钉扎晶界的相场晶体模拟</span></em></p>
+<h3 class="other"><span lang="en">Other projects</span><span lang="zh-CN">其他项目</span></h3>
+<p><a class=""  href="https://github.com/leranlyu/huayuan"><span lang="en">Huayuan ↗</span><span lang="zh-CN">华源水业 ↗</span></a> · <span lang="en">A WeChat mini program for bottled-water delivery.</span><span lang="zh-CN">桶装水配送微信小程序。</span></p>
+<p><a class=""  href="https://github.com/leranlyu/GAMEBOY_DEMO_GROUP2"><span lang="en">Game Boy demo ↗</span><span lang="zh-CN">Game Boy 演示 ↗</span></a> · <span lang="en">A group project in Game Boy assembly.</span><span lang="zh-CN">使用 Game Boy 汇编开发的课程小组项目。</span></p></section>
+<footer id="contact"><h2><span lang="en">Get in touch</span><span lang="zh-CN">联系我</span></h2>
+<div class="actions"><a class=""  href="mailto:llr015@outlook.com">llr015@outlook.com</a><a class="" download href="Leran_Lyu_CV_EN.pdf">English CV ↓</a><a class="" download href="Leran_Lyu_CV_ZH.pdf">中文简历 ↓</a><a class=""  href="#top"><span lang="en">Back to top ↑</span><span lang="zh-CN">回到顶部 ↑</span></a></div>
+<p class="muted">Leran Lyu · Zurich, Switzerland</p></footer>
 </main>
-</div>
 <script>
-var btn=document.getElementById('langBtn');
-function setLang(l){var z=l==='zh';
-document.getElementById('en').hidden=z;document.getElementById('zh').hidden=!z;
-document.getElementById('side-en').hidden=z;document.getElementById('side-zh').hidden=!z;
-btn.textContent=z?'EN':'中文';document.documentElement.lang=z?'zh-CN':'en';
-try{localStorage.setItem('lang',l)}catch(e){}}
-btn.onclick=function(){setLang(document.getElementById('zh').hidden?'zh':'en')};
-var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
-if(saved==='zh'||(!saved&&navigator.language&&navigator.language.indexOf('zh')===0))setLang('zh');
-</script>
-</body>
-</html>
+const root = document.documentElement;
+const button = document.getElementById('langBtn');
+const englishTitle = document.title;
+const plots = [...document.querySelectorAll('img[data-alt]')];
+plots.forEach(img => img.dataset.en = img.alt);
+function setLanguage(zh) {
+  root.lang = zh ? 'zh-CN' : 'en';
+  document.title = zh ? '吕乐然 · 科学机器学习与半导体仿真 | TCAD' : englishTitle;
+  plots.forEach(img => img.alt = zh ? img.dataset.alt : img.dataset.en);
+}
+let saved;
+try { saved = localStorage.getItem('lang') } catch {}
+setLanguage(saved === 'zh' || (!saved && navigator.language.startsWith('zh')));
+button.onclick = () => {
+  setLanguage(root.lang === 'en');
+  try { localStorage.setItem('lang', root.lang === 'en' ? 'en' : 'zh') } catch {}
+};
+</script></body></html>
